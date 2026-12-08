@@ -1,0 +1,12 @@
+timestamp,elapsed_s,event,window_open
+2026-11-08T12:14:31.860+00:00,7.023,first_sample_state,0
+2026-11-08T12:19:08.873+00:00,284.023,sample_inferred_opened,1
+2026-11-08T12:56:48.943+00:00,2544.023,sample_inferred_closed,0
+2026-11-08T13:53:49.963+00:00,5965.023,sample_inferred_opened,1
+2026-11-08T14:21:38.957+00:00,7634.023,sample_inferred_closed,0
+2026-11-08T15:02:47.939+00:00,10103.023,sample_inferred_opened,1
+2026-11-08T15:27:56.925+00:00,11612.023,sample_inferred_closed,0
+2026-11-08T16:17:26.044+00:00,14581.023,sample_inferred_opened,1
+2026-11-08T16:34:01.099+00:00,15576.023,sample_inferred_closed,0
+2026-11-08T17:21:58.181+00:00,18453.023,sample_inferred_opened,1
+2026-11-08T17:39:21.193+00:00,19496.023,sample_inferred_closed,0

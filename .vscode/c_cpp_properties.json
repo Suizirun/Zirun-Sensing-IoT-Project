@@ -1,0 +1,29 @@
+{
+  "version": 4,
+  "env": {
+    "espPackage": "${env:USERPROFILE}/AppData/Local/Arduino15/packages/esp32",
+    "espCore": "${espPackage}/hardware/esp32/3.3.12",
+    "espSdk": "${espPackage}/tools/esp32-libs/3.3.12"
+  },
+  "configurations": [
+    {
+      "name": "ESP32 Arduino",
+      "compilerPath": "${espPackage}/tools/esp-x32/2601/bin/xtensa-esp32-elf-g++.exe",
+      "cppStandard": "gnu++23",
+      "includePath": [
+        "${espCore}/cores/esp32",
+        "${espCore}/variants/esp32",
+        "${espCore}/libraries/BluetoothSerial/src",
+        "${espCore}/libraries/Wire/src",
+        "${espCore}/libraries/WiFi/src",
+        "${espCore}/libraries/Network/src",
+        "${espSdk}/qio_qspi/include",
+        "${espSdk}/include/**",
+        "${env:USERPROFILE}/Documents/Arduino/libraries/Sensirion_I2C_SCD4x/src",
+        "${env:USERPROFILE}/Documents/Arduino/libraries/Sensirion_Core/src"
+      ],
+      "forcedInclude": ["${espCore}/cores/esp32/Arduino.h"],
+      "defines": ["ARDUINO=10607", "ARDUINO_ARCH_ESP32", "ESP32", "ESP_PLATFORM"]
+    }
+  ]
+}

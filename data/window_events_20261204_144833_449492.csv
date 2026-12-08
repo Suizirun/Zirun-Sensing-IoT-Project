@@ -1,0 +1,5 @@
+timestamp,elapsed_s,event,window_open
+2026-12-04T14:48:33.600+00:00,958.023,first_sample_state,0
+2026-12-04T14:48:34.753+00:00,,boot,
+2026-12-04T14:48:34.756+00:00,1.019,initial_state,0
+2026-12-04T14:52:13.308+00:00,219.58,opened,1
